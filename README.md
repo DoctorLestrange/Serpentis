@@ -15,7 +15,7 @@
 [![HTML5 Canvas](https://img.shields.io/badge/Renderer-HTML5_Canvas_2D-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Bundler-Vite_8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![License](https://img.shields.io/badge/License-Apache_2.0-34D399?style=flat-square)](./LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-34D399?style=flat-square)](./LICENSE)
 
 **Serpentis** is a fast, customizable, studio-grade arcade snake game engineered with a pure deterministic simulation core, **Uniform Quadratic B-Spline** continuous body interpolation, woven 3D reptile scale textures, procedural Web Audio synthesis, handcrafted architectural chambers, and a persistent Hall of Fame — packaged as a zero-backend static web application.
 
@@ -141,7 +141,7 @@ The codebase strictly separates deterministic game rules from rendering, persist
 ├── CHANGELOG.md                     # Semantic release notes
 ├── CODE_OF_CONDUCT.md               # Contributor Covenant v2.1
 ├── CONTRIBUTING.md                  # Architecture guidelines & PR workflow
-├── LICENSE                          # Apache License 2.0
+├── LICENSE                          # MIT License
 ├── SECURITY.md                      # Security policy & client-side privacy posture
 ├── index.html                       # HTML5 entry point with SEO / OpenGraph metadata
 ├── package.json                     # Metadata, scripts & minimal production dependencies
@@ -232,4 +232,4 @@ Contributions are warmly welcomed! Please review:
 
 ## 📄 License
 
-Distributed under the **Apache License 2.0**. See [`LICENSE`](./LICENSE) for full details.
+Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for full details.

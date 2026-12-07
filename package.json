@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Serpentis — A studio-grade tactile arcade snake game built with React 19, TypeScript, Tailwind CSS v4, and HTML5 Canvas 2D.",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "homepage": "https://doctorlestrange.github.io/Serpentis/",
   "repository": {
     "type": "git",
